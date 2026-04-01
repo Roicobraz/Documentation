@@ -11,9 +11,5 @@ Ensuite, on présente le sujet, pour l'appliquer par la suite.
 On va traiter de plusieurs langages et plusieurs outils utilisés
 par ceux-ci.
 
- - PHP
- - JavaScript
  - Java
-   - [JavaFx](Java/JavaFx/ui.md)
- - C
- - SQL
+   - [JavaFx](Java/JavaFx/Javafx.md)
