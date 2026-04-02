@@ -12,9 +12,9 @@ Comme tout code en Java, on commence dans un `main`.
 Cette méthode doit faire partie d'une classe enfant de `Application`,
 on y utilise la méthode `launch` qui va lancer le GUI.
 
-```Java 
+```Java
 public class TestApplication extends Application {
-    public static void main(String[] args) {
+    static void main(String[] args) {
         launch(args);
     }
 }
