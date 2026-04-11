@@ -18,14 +18,7 @@ On y retrouve les méthodes suivantes :
 | `setResizable(Boolean)`  |                                                         | true              |
 | `setIconified(Boolean)`  |                                                         | false             |
 | `setMaximized(Boolean)`  |                                                         | false             |
-| `setScene(Scene)`        | Initialiser une scene                                   |                   |
-| `show()`                 | Afficher                                                |                   |
+| `setScene(Scene)`        | Initialiser une scene                                   | -                 |
+| `show()`                 | Afficher la fenêtre                                     | -                 |
+| [...]                    |                                                         |                   |
 
-``` Java
-public void start(Stage)
-{
-    stage.setTitle("Welcome to JavaFX!"); 
-    stage.sizeToScene(); 
-    stage.show(); 
-}
-```

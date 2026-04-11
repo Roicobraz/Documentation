@@ -11,10 +11,8 @@ en commençant par la fenêtre pour ensuite être de plus en plus précis
 les composants.
 
 - [Launch](Launch.md)
-- Stage
+- [Stage](Stage.md)
 - Scene
 - StackPane
 - Component
-  - Button
-  - Text  
-[...]
+- [...]

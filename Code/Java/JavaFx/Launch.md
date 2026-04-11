@@ -29,3 +29,5 @@ public void start(Stage)
     // [...]
 }
 ```
+
+Suite de la documentation → [Stage](Stage.md)
