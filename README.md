@@ -32,6 +32,8 @@ Ensuite, on présente le sujet, pour l'appliquer par la suite.
 On va traiter de plusieurs langages et plusieurs outils utilisés
 par ceux-ci.
 
+- [Git](git.md)
+- [Markdown](markdown.md)
 - Code
   - Algorithmie
   - [C](Code/C/introduction.md)
